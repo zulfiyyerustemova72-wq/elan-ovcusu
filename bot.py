@@ -10,7 +10,7 @@ import telebot
 from telebot import types
 
 # ================= SİZİN MƏLUMATLARINIZ =================
-BOT_TOKEN = "9011764690:AAHmZ-PgoAaksHeORRYiJbFUz1k3Bm9H2rQ"
+BOT_TOKEN = "9011764690:AAHmZ-PgoAaksHeORRYiJbFUzlk3Bm9H2rQ"
 ADMIN_ID = 9213384437
 CHANNEL_USERNAME = "@az_elanlari_2026"
 ODENIS_NOMRESI = "055-317-31-12 (M10 / eManat+)"
