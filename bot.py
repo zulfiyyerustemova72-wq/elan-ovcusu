@@ -18,7 +18,7 @@ ODENIS_NOMRESI = "055-317-31-12 (M10 / eManat+)"
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # ================= 24/7 BULUD (FLASK) SERVERİ =================
-app_flask = Flask(_name_)
+app_flask = Flask(__name__)
 
 @app_flask.route('/')
 def home():
@@ -382,7 +382,7 @@ def scan_loop():
         time.sleep(random.randint(45, 75))
 
 # ================= İŞƏ SALMA =================
-if _name_ == "_main_":
+if __name__ == "__main__":
     init_db()
     threading.Thread(target=run_flask, daemon=True).start()
     threading.Thread(target=scan_loop, daemon=True).start()
