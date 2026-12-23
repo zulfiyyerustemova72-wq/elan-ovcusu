@@ -61,7 +61,7 @@ def register_user(user_id, ref_id=0):
         conn.close()
 
 # ================= CANLI VEB-SAYT (FLASK) =================
-app_flask = Flask(_name_)
+app_flask = Flask(__name__)
 
 HTML_TEMPLATE = """
 <!DOCTYPE html>
@@ -481,7 +481,7 @@ def scan_loop():
         time.sleep(random.randint(50, 80))
 
 # ================= İŞƏ SALMA =================
-if _name_ == "_main_":
+if __name__ == "__main__":
     init_db()
     threading.Thread(target=run_flask, daemon=True).start()
     threading.Thread(target=scan_loop, daemon=True).start()
